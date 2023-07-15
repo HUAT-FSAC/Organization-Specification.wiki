@@ -1,0 +1,15 @@
+## 1. README
+
+每个“实际代码”项目都应该放置一份简明有效的 README.md 于 repo 根目录下，内容应达到：
+  - 简要地介绍该 repo 的主要作用。
+  - 如有特殊的*依赖需要，也应在 README 中特别注明。（使用二级标题 "dependcies/依赖"）
+  - 如有其他文件需要注明的，也应在 README 中注明。
+
+## 2. 项目文件组织
+
+repo 中无特殊需要的，不应上传
+  1. build/、devel/、logs/ 等编译产生的或包含不必要的编译产生的文件的文件夹;
+  2. .idea、.vscode 等存放 IDE 配置的文件夹;
+以上要求可通过在 repo 根目录下编写 [.gitignore](https://zhuanlan.zhihu.com/p/52885189) 实现。
+
+> “特殊的” 指无法通过安装基础开发环境（Ubuntu、ROS-{version}-desktop(-full) 等）所获得的依赖。
