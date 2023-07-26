@@ -16,6 +16,8 @@ repo 中无特殊需要的，不应上传
 
 ## 3. Repo 设置
 
+  - 默认将 Repo 的可见性设为 `private`，如有公开需求，至少需经过组内讨论并一致同意后才能设为公开。
+
 ![image](https://github.com/HUAT-FSAC/Organization-Specification/assets/51020139/d0a54a7f-990f-4709-84cb-962bf4a245e6)
 
   - 除 release 在功能性*开发项目上保留外，packages 和 environments 都应将“关闭”作为初始状态。
