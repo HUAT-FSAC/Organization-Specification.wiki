@@ -13,3 +13,15 @@ repo 中无特殊需要的，不应上传
 以上要求可通过在 repo 根目录下编写 [.gitignore](https://zhuanlan.zhihu.com/p/52885189) 实现。
 
 > “特殊的” 指无法通过安装基础开发环境（Ubuntu、ROS-{version}-desktop(-full) 等）所获得的依赖。
+
+## 3. Repo 设置
+
+![image](https://github.com/HUAT-FSAC/Organization-Specification/assets/51020139/d0a54a7f-990f-4709-84cb-962bf4a245e6)
+
+  - 除 release 在功能性*开发项目上保留外，packages 和 environments 都应将“关闭”作为初始状态。
+  - 至于 description，可将其作为 readme 的总结。
+  
+  ### Topics 分类表
+
+    1. feature —— 功能包
+    2. basic —— 基础依赖包
